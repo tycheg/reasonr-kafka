@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/twmb/franz-go v1.22.3
 	github.com/twmb/franz-go/pkg/kmsg v1.15.2
-	github.com/tycheg/reasonr-engine/port v0.1.0
+	github.com/tycheg/reasonr-engine/port v0.2.0
 )
 
 require (

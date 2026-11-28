@@ -6,5 +6,5 @@ github.com/twmb/franz-go v1.22.3 h1:RHe35s34pKefMLyL+ZYJ6mQVtfFZz4zHDHVkTyACur0=
 github.com/twmb/franz-go v1.22.3/go.mod h1:OhbFLkvp6GLcN5daC7I4Q2z0W/rFP16HG+gTbe9CDC4=
 github.com/twmb/franz-go/pkg/kmsg v1.15.2 h1:uqpiNaTc2xbXNPXu1xFrOuUkQKwkwRmy43lOQINpqk0=
 github.com/twmb/franz-go/pkg/kmsg v1.15.2/go.mod h1:sGkGxKexpRLBThFHJLjjywcyfkK09qB/g+X+wFWZQ/A=
-github.com/tycheg/reasonr-engine/port v0.1.0 h1:CrGGZO4Q94cSICnTJljQ5GSKE2ouyu6lZRpy9XncNvE=
-github.com/tycheg/reasonr-engine/port v0.1.0/go.mod h1:PB/8ajFBwWdSB1cfgmtzpKEYr6C7Hlzc7AFJ4jOEAa8=
+github.com/tycheg/reasonr-engine/port v0.2.0 h1:4XTzP5LIA0jOAJl89cEoL/S8GJ06aHRmUFRoNJXzDsw=
+github.com/tycheg/reasonr-engine/port v0.2.0/go.mod h1:LbU8trZFkH6F0m/zZBUgUDNO6j1eSypL4MdGeE+WNLQ=
