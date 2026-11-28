@@ -35,7 +35,7 @@ kafka-up:
 		-e KAFKA_CONTROLLER_QUORUM_VOTERS=1@localhost:9093 \
 		-e KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR=1 -e KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR=1 \
 		-e KAFKA_TRANSACTION_STATE_LOG_MIN_ISR=1 -e KAFKA_AUTO_CREATE_TOPICS_ENABLE=false \
-		apache/kafka:3.9.1
+		apache/kafka:4.4.0
 	# The readiness probe runs inside the container: the host listener
 	# advertises localhost:19092, which exists only outside, so it uses INTERNAL.
 	until docker exec reasonr-kafka /opt/kafka/bin/kafka-topics.sh --bootstrap-server localhost:29092 --list >/dev/null 2>&1; do sleep 1; done
